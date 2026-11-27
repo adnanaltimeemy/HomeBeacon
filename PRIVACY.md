@@ -17,7 +17,7 @@ The rest of this policy explains this in detail. It applies to version 1.0 of Ho
 
 HomeBeacon is published by **Adnan Altimeemy**, an independent developer based in the United Kingdom. In this policy, "I", "me" and "my" mean Adnan Altimeemy.
 
-- **Postal address:** 59 Milwain Road, Manchester, M19 2PT, United Kingdom
+- **Postal address:** Manchester, M19 2PT, United Kingdom
 - **Email:** adnanaltimeemy@gmail.com
 
 If you have any questions about privacy or this policy, email me and I'll reply within one month.
