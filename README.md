@@ -48,72 +48,7 @@ The app adapts to the device: **iPad** uses a sidebar with every section; **iPho
 
 Full details: [Privacy Policy](docs/PRIVACY.md).
 
-## Getting started
 
-### Requirements
-
-* Xcode 16 or later
-* iOS / iPadOS 18 SDK
-* No third-party dependencies
-
-### Build and run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/HomeBeacon.git
-   cd HomeBeacon
-   ```
-2. Open `HomeBeacon.xcodeproj`.
-3. Select the **HomeBeacon** target → **Signing & Capabilities**, choose your team, and change the bundle identifier from `com.yourcompany.homebeacon`.
-4. Pick an iPhone or iPad simulator and press `⌘R`.
-
-On first launch, the app loads a sample household (a home and a let flat) so every screen has data. Clear it in **Settings → Erase all data**.
-
-> **Tip:** Prefer [XcodeGen](https://github.com/yonaskolb/XcodeGen)? A `project.yml` is included—just run `xcodegen generate`.
-
-## Project structure
-
-```text
-HomeBeacon/
-├── HomeBeacon.xcodeproj          Xcode 16 project (folder-synchronised)
-├── project.yml                   XcodeGen spec (optional)
-├── docs/
-│   ├── USER_GUIDE.md             End-user guide
-│   ├── PRIVACY.md                Privacy policy
-│   └── images/                   README assets
-└── HomeBeacon/
-    ├── App/                      App entry point and ModelContainer
-    ├── Models/                   SwiftData models, enums, energy plan
-    ├── Services/                 Notifications, agenda, budget maths, reminder templates,
-    │                             energy reference data, quote providers, sample data, theme
-    ├── Views/                    Dashboard, Bills, Energy, Maintenance, Reminders,
-    │                             Appliances, Budget, Settings, shared components
-    └── Assets.xcassets           App icon (default, dark, tinted) and accent colour
-```
-
-## Architecture
-
-* **SwiftUI + SwiftData**, Swift 5 language mode, iOS 18 deployment target.
-* **Apple frameworks only:** Swift Charts, PhotosUI, QuickLook, UserNotifications, UniformTypeIdentifiers.
-* **CloudKit-ready models:** Every attribute has a default and every relationship is optional. To enable iCloud sync or family sharing, add the iCloud (CloudKit) capability and pass `cloudKitDatabase: .automatic` to the `ModelConfiguration` in `HomeBeaconApp.swift`.
-* Enums are stored as raw strings for safe schema evolution.
-* `NotificationManager` rebuilds all pending reminders on launch, so they stay correct after edits, restores, and time-zone changes.
-
-## Maintaining the Energy Deal Check
-
-* **Price cap data** is in `Services/EnergyReference.swift` and currently holds Ofgem's 1 October – 31 December 2026 Direct Debit GB-average rates. Ofgem updates the cap every three months (next announcements: 25 Nov 2026, 23 Feb 2027, 26 May 2027). Update the file each quarter or move it to remote config. The app warns users if the figures go out of date.
-* **Live tariffs** come from the free Octopus Energy public API (no key needed). The UI labels these as single-supplier results, never as the whole market.
-* **Whole-market comparison:** `PartnerQuoteProvider` in `Services/EnergyQuoteProviders.swift` is the slot for an Ofgem-accredited comparison partner (for example, the Uswitch Energy Partners API or Switchcraft Energy API). Add `EnergyPartnerBaseURL` and `EnergyPartnerAPIKey` (ideally served from a backend, never committed to this repo) and implement `quotes(for:)`. Until then, users see "Coming soon".
-
-## Roadmap
-
-* [ ] Whole-market energy comparison and switching through a comparison partner
-* [ ] StoreKit 2 subscriptions (Free, HomeBeacon Plus, Landlord Pro)
-* [ ] iCloud sync and family sharing (`CKShare`)
-* [ ] Home Screen widgets for upcoming bills and checks
-* [ ] Receipt and manual scanning with VisionKit
-* [ ] Export my data (CSV / PDF), including reports for landlords' accountants
-* [ ] Trusted tradespeople directory
 
 ## Contact
 
