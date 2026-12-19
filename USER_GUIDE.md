@@ -131,47 +131,6 @@ Open a bill to see its category, how often it repeats, payment method, reminder 
 
 To change a bill, tap **Edit**. To remove it with its history, tap **Delete bill**.
 
-## Energy Deal Check
-
-The Energy Deal Check shows what your gas and electricity really cost per year, compares it with the Ofgem price cap, and tells you when it's worth looking for a better deal. Open it from the Home dashboard card, the top of the Bills screen, or the iPad sidebar.
-
-### Adding your energy plan
-
-Have your latest energy bill or annual statement to hand, then tap **Add my energy plan**.
-
-1. **Supplier:** your supplier, tariff name, and whether you have gas and electricity, electricity only or gas only.
-2. **Location:** enter your postcode and tap **Find region**. Prices vary by region, and your postcode is only used to look this up. You can also pick the region from the list.
-3. **Rates:** your unit rate (pence per kWh) and standing charge (pence per day) for each fuel. If you're on your supplier's standard variable tariff and don't have the bill, tap **Fill with current price cap rates**.
-4. **Yearly usage:** look for "estimated annual consumption" on your bill. If you can't find it, tap **Use a typical household's usage**, but your real figures give a much more accurate result.
-5. **Contract:** turn on **Fixed-price deal** if you have one, then enter when the fix ends and the exit fee per fuel. Tap **Save**.
-
-### Reading your results
-
-The top card shows your estimated yearly cost and the monthly equivalent. Below it, plain-English messages tell you where you stand:
-
-| Message | What it means |
-| --- | --- |
-| Switch now with no exit fees | Your fix ends within 49 days. Suppliers can't charge exit fees in this window, so it's the best time to compare. |
-| Fixed until (date) | Shows when your penalty-free window opens, and what leaving earlier would cost in exit fees. |
-| Your fixed deal has ended | You've probably moved to a standard variable tariff, which usually costs more. Compare deals now. |
-| Above / below the price cap | How your yearly cost compares with the current price cap rates at your usage. |
-| You're on a variable tariff | Your prices can change every three months. Shows the date of Ofgem's next announcement. |
-| Price cap reference needs updating | The built-in figures are out of date. Update the app. |
-
-**You vs the price cap** draws your yearly cost next to what the same usage would cost at the cap rates. **Your current rates** lists each rate with an arrow showing whether it's above, below or in line with the cap.
-
-The price cap figures are Ofgem's GB-average Direct Debit rates, so real regional prices differ slightly. Use the comparison as a guide, not an exact quote.
-
-### Finding a better deal
-
-Under **Find a better deal** there are three options:
-
-- **Compare the whole market:** comparison across all suppliers through an accredited comparison partner. This shows "Coming soon" until the partnership is live.
-- **Live Octopus Energy tariffs:** real-time Octopus prices for your region, ranked cheapest first for your own usage. The **Save** figure already subtracts any exit fees you'd pay today. Turn on **Fixed deals only** to hide variable tariffs, pull down to refresh, and tap a tariff to view it on Octopus's website. These results come from one supplier, so other suppliers may be cheaper.
-- **Ask your supplier for their best deal:** suppliers often have cheaper fixes for existing customers, so it's worth a call.
-
-Always check the full tariff details before you switch.
-
 ### Energy reminders
 
 For a fixed deal, HomeBeacon sends two notifications: one when your 49-day penalty-free switching window opens, and a final nudge a week before the fix ends.
@@ -403,18 +362,3 @@ Open the bill, swipe left on the payment in **Payment history** to delete it, th
 
 The Budget counts only what's recorded in HomeBeacon: bill payments, completed job costs and appliance services. Check for Direct Debits you haven't marked as paid, or jobs completed without a final cost.
 
-### Octopus tariffs won't load
-
-You need an internet connection and a postcode or region on your energy plan. Pull down on the results to try again, or tap **Try again**. If it still fails, the tariff service may be down for a while.
-
-### Why does "Compare the whole market" say Coming soon?
-
-Whole-market comparison needs a partnership with an Ofgem-accredited comparison service, which is being set up. Until then, use the live Octopus tariffs and ask your own supplier for its best deal.
-
-### Can my family share the same household?
-
-Not yet. Your data stays on the device you entered it on. Family sharing across devices is planned for a future update.
-
-### The Energy Deal Check says the price cap figures need updating
-
-Ofgem changes the price cap every three months, and the app's figures are updated with each new version. Install the latest update from the App Store.
