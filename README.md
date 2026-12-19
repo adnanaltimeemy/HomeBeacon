@@ -33,7 +33,6 @@ Homeowners, tenants, and landlords often juggle bill dates, repairs, safety cert
 | :--- | :--- |
 | **Home dashboard** | Home health score, key totals, overdue items, a 30-day agenda with one-tap Paid / Done buttons, and a spending snapshot |
 | **Bill tracker** | Recurring bills with due dates, Direct Debit flags, payment history, and reminders. Recording a payment rolls the due date forward automatically |
-| **Energy Deal Check** | True yearly energy cost compared with the Ofgem price cap, alerts for the 49-day penalty-free switching window, and live Octopus Energy tariffs for the user's region |
 | **Maintenance** | Jobs by room and priority, with estimated and actual costs, contractors, linked appliances, and repeating jobs |
 | **Smart reminders** | 22 UK templates (gas safety CP12, EICR, EPC, boiler service, smoke and CO alarms, legionella, and more) plus custom reminders, all as local notifications |
 | **Appliances** | Photos, model and serial numbers, warranty status, PDF manuals and receipts (Quick Look), support numbers, and service history |
@@ -48,9 +47,7 @@ The app adapts to the device: **iPad** uses a sidebar with every section; **iPho
 * The only network call is the optional **Octopus Energy public API** (`api.octopus.energy`) for postcode-to-region lookup and tariff prices. Usage, rates, and supplier details never leave the device.
 * Reminders are **local notifications** scheduled on the device.
 
-Full details: [Privacy Policy](docs/PRIVACY.md).
-
-
+Full details: [Privacy Policy](/PRIVACY.md).
 
 ## Contact
 
