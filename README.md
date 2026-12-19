@@ -18,7 +18,7 @@ A smart home manager for iPhone and iPad: bills, maintenance, safety checks, app
 | :--- | :--- |
 | [User Guide](docs/USER_GUIDE.md) | How to use every feature, step by step, plus troubleshooting and FAQ |
 | [Privacy Policy](docs/PRIVACY.md) | What data the app handles, what leaves the device, and your rights under UK GDPR |
-| [SUPPORT.md](docs/SUPPORT.md) |  Answers to common questions (notifications, moving to a new phone, deleting data, cost) and links to the User Guide and Privacy Policy.
+| [SUPPORT.md](/SUPPORT.md) |  Answers to common questions (notifications, moving to a new phone, deleting data, cost) and links to the User Guide and Privacy Policy.
  
 
 ## About
