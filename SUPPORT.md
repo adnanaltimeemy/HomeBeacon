@@ -44,8 +44,8 @@ No. HomeBeacon is free, with no in-app purchases or adverts.
 
 ## More help
 
-- [User Guide](docs/USER_GUIDE.md): every feature explained step by step
-- [Privacy Policy](docs/PRIVACY.md): what the app does with your information
+- [User Guide](/USER_GUIDE.md): every feature explained step by step
+- [Privacy Policy](/PRIVACY.md): what the app does with your information
 
 ---
 
